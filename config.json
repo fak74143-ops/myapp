@@ -1,0 +1,15 @@
+{
+  "inbounds": [{
+    "port": 10000,
+    "protocol": "vless",
+    "settings": {
+      "clients": [{"id": "UUID-خودتان"}],
+      "decryption": "none"
+    },
+    "streamSettings": {
+      "network": "ws",
+      "wsSettings": {"path": "/ws"}
+    }
+  }],
+  "outbounds": [{"protocol": "freedom"}]
+}
