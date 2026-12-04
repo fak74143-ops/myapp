@@ -3,7 +3,7 @@
     "port": 10000,
     "protocol": "vless",
     "settings": {
-      "clients": [{"id": "UUID-خودتان"}],
+      "clients": [{"id": "a81d52c9-4e60-4b17-83fd-09c7e2b6d1f4"}],
       "decryption": "none"
     },
     "streamSettings": {
